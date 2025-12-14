@@ -5,3 +5,4 @@ google-genai==1.55.0
 rdkit==2025.9.3
 python-dotenv==1.2.1
 SQLAlchemy==2.0.44
+gunicorn
