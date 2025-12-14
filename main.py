@@ -15,7 +15,7 @@ app.include_router(auth_router)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://chemfind.netlify.app/"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -167,3 +167,4 @@ def add_history(item: dict, db: Session = Depends(get_db)):
             "justification": history_entry.justification
         }
     }
+
